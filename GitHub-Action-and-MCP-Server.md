@@ -1,8 +1,8 @@
 # GitHub Action & MCP Server
 
-## 1. Official Reusable GitHub Action
+## 1. Official GitHub Marketplace Action
 
-Add `techwithshadab/pqaudit@v1` ([`action.yml`](https://github.com/techwithshadab/pqaudit/blob/main/action.yml)) directly to any workflow:
+Published on the **[GitHub Marketplace](https://github.com/marketplace/actions/pqaudit-post-quantum-readiness-audit)**. Add `techwithshadab/pqaudit@v1` directly to any workflow:
 
 ```yaml
 - name: Run pqaudit Post-Quantum Readiness Audit
@@ -22,7 +22,7 @@ Outputs `readiness-score`, `readiness-grade`, `agility-score`, `agility-grade`, 
 ```yaml
 repos:
   - repo: https://github.com/techwithshadab/pqaudit
-    rev: v1.0.1
+    rev: v1.0.2
     hooks:
       - id: pqaudit
 ```

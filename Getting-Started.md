@@ -1,12 +1,17 @@
 # Getting Started
 
-## 1. Install `pqaudit`
+## 1. Install `pqaudit` (or Try Zero-Install via `uvx`)
 
 Requires **Python 3.10+** with **zero external runtime dependencies**:
 
 ```bash
+# Zero-install trial (uvx)
+uvx pqaudit scan --host cloudflare.com --ssh github.com:22
+
+# Or install via PyPI, Docker (GHCR), or Homebrew
 pip install pqaudit
-pqaudit --version
+docker run --rm -v "$PWD:/workspace:ro" ghcr.io/techwithshadab/pqaudit:latest audit --no-env --path /workspace
+brew install --formula https://raw.githubusercontent.com/techwithshadab/pqaudit/main/packaging/homebrew/pqaudit.rb
 ```
 
 ## 2. Run Your First Audit

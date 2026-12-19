@@ -4,12 +4,17 @@
 
 ![pqaudit Architecture Overview](https://raw.githubusercontent.com/techwithshadab/pqaudit/main/docs/assets/pqaudit-architecture-overview.jpg)
 
-## Quick Install
+## Quick Install (Zero-Install `uvx`, PyPI, Docker, Homebrew)
 
 ```bash
+# Try in 1 second with zero install
+uvx pqaudit scan --host cloudflare.com --ssh github.com:22
+uvx pqaudit audit --path .
+
+# Or install via PyPI / Docker / Homebrew
 pip install pqaudit
-# or isolated:
-pipx install pqaudit
+docker run --rm -v "$PWD:/workspace:ro" ghcr.io/techwithshadab/pqaudit:latest audit --no-env --path /workspace
+brew install --formula https://raw.githubusercontent.com/techwithshadab/pqaudit/main/packaging/homebrew/pqaudit.rb
 ```
 
 ## Wiki Navigation
@@ -25,6 +30,8 @@ pipx install pqaudit
 ## Official Resources
 
 - **Full MkDocs Documentation Site:** https://techwithshadab.github.io/pqaudit/
+- **Live PQC Readiness Leaderboard (TLS 1.3 ML-KEM, SSHv2, 20 OSS Repos):** https://techwithshadab.github.io/pqaudit/leaderboard/
+- **Live Interactive HTML Report Demo:** https://techwithshadab.github.io/pqaudit/demo/sample-report.html
+- **GitHub Marketplace Action:** https://github.com/marketplace/actions/pqaudit-post-quantum-readiness-audit
 - **PyPI Package:** https://pypi.org/project/pqaudit/
-- **Reusable GitHub Action:** https://github.com/techwithshadab/pqaudit/blob/main/action.yml
 - **Source Repository:** https://github.com/techwithshadab/pqaudit

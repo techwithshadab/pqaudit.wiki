@@ -12,7 +12,8 @@
 ### Official Links
 
 - [Documentation Site (MkDocs)](https://techwithshadab.github.io/pqaudit/)
+- [Live PQC Leaderboard (TLS/SSH/OSS)](https://techwithshadab.github.io/pqaudit/leaderboard/)
+- [Interactive HTML Report Demo](https://techwithshadab.github.io/pqaudit/demo/sample-report.html)
+- [GitHub Marketplace Action](https://github.com/marketplace/actions/pqaudit-post-quantum-readiness-audit)
 - [PyPI Package (`pip install pqaudit`)](https://pypi.org/project/pqaudit/)
-- [Reusable GitHub Action (`action.yml`)](https://github.com/techwithshadab/pqaudit/blob/main/action.yml)
-- [2026 OSS Benchmark (11 Repos)](https://github.com/techwithshadab/pqaudit/blob/main/docs/reports/oss-benchmark-2026.md)
 - [PQC Standards Log](https://github.com/techwithshadab/pqaudit/blob/main/docs/PQC_STANDARDS_LOG.md)
