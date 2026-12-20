@@ -1,6 +1,6 @@
 # Scoring v2 Guide
 
-![pqaudit Scoring v2 Model](https://raw.githubusercontent.com/techwithshadab/pqaudit/main/docs/assets/pqaudit-scoring-v2-model.jpg)
+![pqaudit Scoring v2 Model](https://raw.githubusercontent.com/techwithshadab/pqaudit/main/docs/assets/pqaudit-scoring-v2-model.png)
 
 `pqaudit` Scoring v2 computes **four orthogonal, 100% deterministic metrics** (never a black-box score):
 

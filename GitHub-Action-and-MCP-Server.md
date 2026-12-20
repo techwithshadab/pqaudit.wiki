@@ -22,7 +22,7 @@ Outputs `readiness-score`, `readiness-grade`, `agility-score`, `agility-grade`, 
 ```yaml
 repos:
   - repo: https://github.com/techwithshadab/pqaudit
-    rev: v1.0.2
+    rev: v1.0.3
     hooks:
       - id: pqaudit
 ```

@@ -1,6 +1,6 @@
 # AI & Agentic Post-Quantum Auditing
 
-![AI & Agentic Post-Quantum Threat Surface](https://raw.githubusercontent.com/techwithshadab/pqaudit/main/docs/assets/pqaudit-ai-agentic-pqc.jpg)
+![AI & Agentic Post-Quantum Threat Surface](https://raw.githubusercontent.com/techwithshadab/pqaudit/main/docs/assets/pqaudit-ai-agentic-pqc.png)
 
 `pqaudit` inspects **four AI & Agentic threat layers** natively with zero external dependencies (`pqaudit/aiscan.py`):
 
