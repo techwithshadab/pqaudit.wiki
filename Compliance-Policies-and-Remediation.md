@@ -27,6 +27,26 @@ pqaudit remediate ./infra/ --format diff
 pqaudit remediate ./infra/nginx.conf --apply
 ```
 
+### What `--apply` will and will not touch
+
+Remediation is dry-run by default; `--apply` is the only command in pqaudit that
+writes to files it discovered itself, so it is deliberately conservative:
+
+- **Symlinks are skipped**, and every target is checked to resolve inside the
+  path you passed, so a link inside a scanned tree cannot redirect a write.
+- **Backups and patch leftovers** (`.bak`, `.orig`, `.rej`, `.swp`) are never
+  targets, so re-running leaves your original `.bak` intact.
+- **Source and documentation files are never rewritten.** A `.py`, `.md` or
+  `.json` file that merely mentions `Ciphers` or `ssl_protocols` is not a config.
+- **File mode and line endings are preserved**, so a `0600` config keeps its
+  permissions and a CRLF file stays CRLF.
+- Configs that are not valid UTF-8 are patched byte-for-byte rather than skipped.
+
+> **Upgrading from 1.0.2 or earlier?** The first three protections above were
+> added in 1.0.3. See the
+> [security advisory](https://github.com/techwithshadab/pqaudit/blob/main/SECURITY.md#security-advisories)
+> for what to check if you ran `--apply` on an older version.
+
 ## 3. Org-Wide Portfolio Aggregation (`pqaudit aggregate`)
 
 Merge JSON audit snapshots and CycloneDX 1.6 CBOMs across repositories into an interactive Executive HTML dashboard, consolidated CBOM, and cross-repo burn-down trend:

@@ -39,6 +39,18 @@ pqaudit scan \
   --require-pq-kex
 ```
 
+`--require-pq-kex` accepts any post-quantum key exchange, including
+`sntrup761x25519-sha512@openssh.com`. sntrup761 is genuinely post-quantum but is
+not a NIST standard, so it satisfies neither CNSA 2.0 nor NIST IR 8547. Use
+`--require-mlkem` where the gate must mean FIPS 203 ML-KEM specifically:
+
+```bash
+pqaudit scan --ssh github.com:22 --require-mlkem
+```
+
+Both flags are available on `scan`, `audit` and `pcap`, and exit `2` when the
+gate fails.
+
 ## 4. Fleet Discovery & Offline PCAP Analysis
 
 ```bash
